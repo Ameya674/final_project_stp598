@@ -1,0 +1,5 @@
+model,max R-hat,min bulk ESS,min tail ESS,divergences
+1 weather only,1.0,6470.0,5455.0,0
+2 + year,1.0,2211.0,2762.0,0
+3 + year + county (iid),1.0,2170.0,2902.0,0
+4 + year + county (BYM2),1.0,1011.0,1516.0,0
