@@ -1,0 +1,6 @@
+,mean % change,95% interval,P(effect > 0)
+hail,25.31,17.1 to 33.9,1.0
+wind,15.09,9.2 to 21.2,1.0
+tornado,7.36,3.2 to 11.6,1.0
+tropical,5.21,0.1 to 10.3,0.98
+max_hail_size,24.02,16.6 to 32.0,1.0

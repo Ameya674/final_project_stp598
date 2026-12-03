@@ -1,0 +1,11 @@
+,% change,p-value
+hail,38.282,0.0
+wind,27.105,0.0
+tornado,9.223,0.002
+tropical,19.499,0.0
+max_hail_size,24.137,0.0
+hail_lag,-0.277,0.96
+wind_lag,3.123,0.475
+tornado_lag,-1.044,0.707
+tropical_lag,7.321,0.017
+max_hail_size_lag,9.256,0.089
